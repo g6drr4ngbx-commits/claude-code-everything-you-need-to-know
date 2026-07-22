@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "skills": {
+    "business-brainstorm": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/business-brainstorm/SKILL.md",
+      "computedHash": "9e9dbb50dfab2ae7a2d97398d992c17a96b3c8961296803762b1219ef2ada354"
+    },
+    "company-brain": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/company-brain/SKILL.md",
+      "computedHash": "0687f81998d00b495c1ef3cd3fa03ebe0f0719ba7b55c254b9e68e73d6a61a09"
+    },
+    "company-cfo": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/company-cfo/SKILL.md",
+      "computedHash": "7211494111c0e7ea065d39d43d84725bd58f8fa6e1128e2804b00bf439b94e7d"
+    },
+    "decide": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/decide/SKILL.md",
+      "computedHash": "131bed6ef9dedbbc280e788373544e387b88b29d0b16d18d3943bd48123a9208"
+    },
+    "deep-research": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/deep-research/SKILL.md",
+      "computedHash": "198be40ed824b3657f1c78461e3edde6f275a5b1e275e9fc55f4e6f0eb5b89ec"
+    },
+    "domain": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/domain/SKILL.md",
+      "computedHash": "0b708c1df2e26267c03d82cefb7495b1d5e73f6197f9e71ea777bb487431366f"
+    },
+    "jab-hook": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/jab-hook/SKILL.md",
+      "computedHash": "484c19b8eb68c28ae45741cb1a82d254b25741659d1b68710048852214cb8f27"
+    },
+    "loopify": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/loopify/SKILL.md",
+      "computedHash": "2ef1d99676fe1405a53071a0ec8d72ae41d4f33d7d233cc518d7f671df1ee331"
+    },
+    "paste": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/paste/SKILL.md",
+      "computedHash": "3a7e2be2a98092633674b0211676a80608edd5356b87a55dd4e682d76f7f8f28"
+    },
+    "personal-cfo": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/personal-cfo/SKILL.md",
+      "computedHash": "ae3a5ff30c864d3cac31ec2f78ab2af38ed1de45ef9ca34169532da31bf0f9cd"
+    },
+    "pm": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/pm/SKILL.md",
+      "computedHash": "3fe29e442c68b9c3ad3256b964e1b3722bc28473b4436517423a7255d163b48f"
+    },
+    "read-book": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/read-book/SKILL.md",
+      "computedHash": "289352798bb8ab259d1b02cba30eeeaea696c9080c2b093e279adc057595868e"
+    },
+    "second-brain": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/second-brain/SKILL.md",
+      "computedHash": "6325908f913536925b8a38879d8ab82d03de11ff46e4e440d057af19ce9d3b55"
+    },
+    "skillify": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/skillify/SKILL.md",
+      "computedHash": "95b159265fe72f983bb5af0eb09d010d10c331be1f69859de4f9668c60aabd0e"
+    },
+    "slide-deck": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/slide-deck/SKILL.md",
+      "computedHash": "d16807effdfd499e01d7810b764f7534b0b164900cb54e794fb9a3d225218e69"
+    },
+    "social-fetch": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/social-fetch/SKILL.md",
+      "computedHash": "cc4d3bb2fe2bc7af106bda77c47436f8bd48c63cab8c0b7b5b7f04aa8c500b39"
+    },
+    "toolify": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/toolify/SKILL.md",
+      "computedHash": "a6b0bcbb652f08c6c45d2d78eb4f9e9e1f56cc90275ccdba395816ce39d180b8"
+    },
+    "unstuck": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/unstuck/SKILL.md",
+      "computedHash": "368ca2201b34bed81eb25f675d1dc3c406d7e41ac4fd6f683d15893a9f1e9a90"
+    },
+    "watch-video": {
+      "source": "coreyhaines31/makerskills",
+      "sourceType": "github",
+      "skillPath": "skills/watch-video/SKILL.md",
+      "computedHash": "dddecd6a959032e7011460d58f766747251a44f39027f913665d00fde492ed22"
+    }
+  }
+}

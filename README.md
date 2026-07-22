@@ -45,7 +45,7 @@ The four extension points in Claude Code, side by side:
 
 ## 📚 What's inside
 
-**Fundamentals** — [What is Claude Code?](#what-is-claude-code) · [Setup](#claude-code-setup) · [Prompt Engineering](#prompt-engineering-deep-dive)
+**Fundamentals** — [What is Claude Code?](#what-is-claude-code) · [Installation](#installation) · [Setup](#claude-code-setup) · [Prompt Engineering](#prompt-engineering-deep-dive)
 
 **Workflow extensions** — [Slash Commands](#claude-commands) · [Skills](#claude-skills) · [Hooks](#hooks)
 
@@ -100,6 +100,41 @@ Three launches landed in quick succession this summer: **Claude Opus 4.8** (May 
 > *[→ Full specs, capabilities, and pricing in `docs/reference/models.md`](docs/reference/models.md)*
 
 ---
+### Installation
+
+Claude Code runs as a standalone CLI. Pick whichever install method fits your platform — they all install the same `claude` binary.
+
+| Method | Command | Notes |
+|---|---|---|
+| **npm** *(most common)* | `npm install -g @anthropic-ai/claude-code` | Requires Node.js 18+ |
+| **Native binary** *(no Node required)* | `curl -fsSL https://claude.ai/install.sh \| bash` | macOS, Linux, WSL |
+| **Homebrew** *(macOS)* | `brew install --cask claude-code` | Managed updates via `brew upgrade` |
+| **Windows (native)** | `irm https://claude.ai/install.ps1 \| iex` | PowerShell, no WSL required |
+
+> Full platform matrix, offline installers, and enterprise/MDM deployment options are in the [official install guide](https://code.claude.com/docs/en/setup).
+
+**Verify the install:**
+
+```bash
+claude --version
+claude doctor   # checks auth, config, and environment health
+```
+
+**Updating:**
+
+```bash
+claude update           # or re-run your install method (npm/brew/curl)
+```
+
+**Uninstalling:**
+
+```bash
+npm uninstall -g @anthropic-ai/claude-code   # npm installs
+# or: brew uninstall --cask claude-code      # Homebrew installs
+rm -rf ~/.claude                             # optional: remove local config/history
+```
+
+---
 ### Claude Code Setup
 
 > ⏱️ **5-minute setup.** Get from zero to your first AI-assisted commit.
@@ -110,7 +145,7 @@ Three launches landed in quick succession this summer: **Claude Opus 4.8** (May 
 npm install -g @anthropic-ai/claude-code
 ```
 
-> Requires Node.js 18+. For other install methods (Homebrew, curl, native binary), see the [official install guide](https://code.claude.com/docs/en/setup).
+> Requires Node.js 18+. For other install methods and platform details, see [Installation](#installation) above.
 
 #### 2. Authenticate
 
